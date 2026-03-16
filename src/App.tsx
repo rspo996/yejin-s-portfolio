@@ -1,5 +1,6 @@
 import { Header } from './components/Header/Header';
 import { Hero } from './components/Hero/Hero';
+import { Skills } from './components/Skills/Skills';
 import './App.css';
 
 function App() {
@@ -8,7 +9,7 @@ function App() {
       <Header />
       <main>
         <Hero />
-        {/* Other sections will be added here */}
+        <Skills />
       </main>
     </div>
   );
