@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { CheckCircle2, Zap, Monitor, Music, Layers, Cpu } from 'lucide-react';
+import { CheckCircle2, Zap, Music, Layers, Cpu } from 'lucide-react';
 import styles from './Skills.module.css';
 
 const currentSkills = [
