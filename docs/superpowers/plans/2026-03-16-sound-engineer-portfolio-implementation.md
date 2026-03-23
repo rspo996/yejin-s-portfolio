@@ -22,36 +22,9 @@
 - Create: `src/index.css`
 
 - [x] **Step 1: Vite 프로젝트 생성**
-Run: `npm create vite@latest . -- --template react-ts`
-Expected: 프로젝트 파일들이 현재 디렉토리에 생성됨
-
 - [x] **Step 2: 기본 의존성 설치**
-Run: `npm install lucide-react framer-motion`
-Expected: `package.json`에 의존성 추가됨
-
-- [ ] **Step 3: 기본 스타일 설정 (글로벌 변수 및 테마)**
-Modify: `src/index.css`
-```css
-:root {
-  --bg-dark: #121212;
-  --bg-card: #1a1a1a;
-  --accent-mint: #00ffcc;
-  --accent-orange: #ff9900;
-  --text-main: #e0e0e0;
-  --text-dim: #888888;
-  --border-color: #333333;
-}
-
-body {
-  background-color: var(--bg-dark);
-  color: var(--text-main);
-  margin: 0;
-  font-family: 'Pretendard', sans-serif;
-}
-```
-
-- [ ] **Step 4: 커밋**
-Run: `git add . && git commit -m "chore: initial project setup with vite and base styles"`
+- [x] **Step 3: 기본 스타일 설정 (글로벌 변수 및 테마)**
+- [x] **Step 4: 커밋**
 
 ### Task 2: 네비게이션 및 기본 레이아웃 컴포넌트 구현
 
@@ -60,46 +33,10 @@ Run: `git add . && git commit -m "chore: initial project setup with vite and bas
 - Create: `src/components/Header/Header.module.css`
 - Modify: `src/App.tsx`
 
-- [ ] **Step 1: Header 컴포넌트 작성**
-```tsx
-import styles from './Header.module.css';
-
-export const Header = () => (
-  <header className={styles.header}>
-    <div className={styles.logo}>[SOUND ENGINEER]</div>
-    <nav className={styles.nav}>
-      <a href="#projects">PROJECTS</a>
-      <a href="#skills">SKILLS</a>
-      <a href="#about">ABOUT</a>
-      <a href="#contact">CONTACT</a>
-    </nav>
-  </header>
-);
-```
-
-- [ ] **Step 2: Header 스타일 작성**
-```css
-.header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 1.5rem 2rem;
-  background: rgba(18, 18, 18, 0.8);
-  backdrop-filter: blur(10px);
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  border-bottom: 1px solid var(--border-color);
-}
-.logo { font-weight: bold; color: var(--accent-mint); }
-.nav { display: flex; gap: 2rem; }
-.nav a { text-decoration: none; color: var(--text-main); font-size: 0.9rem; transition: color 0.3s; }
-.nav a:hover { color: var(--accent-mint); }
-```
-
-- [ ] **Step 3: App.tsx에 Header 적용**
-- [ ] **Step 4: 커밋**
-Run: `git add . && git commit -m "feat: add sticky header component"`
+- [x] **Step 1: Header 컴포넌트 작성**
+- [x] **Step 2: Header 스타일 작성**
+- [x] **Step 3: App.tsx에 Header 적용**
+- [x] **Step 4: 커밋**
 
 ---
 
@@ -111,10 +48,10 @@ Run: `git add . && git commit -m "feat: add sticky header component"`
 - Create: `src/components/Hero/Hero.tsx`
 - Create: `src/components/Hero/Hero.module.css`
 
-- [ ] **Step 1: Hero 컴포넌트 작성 (한국어 포함)**
-- [ ] **Step 2: Hero 스타일 작성 (그라데이션 배경)**
-- [ ] **Step 3: App.tsx에 적용**
-- [ ] **Step 4: 커밋**
+- [x] **Step 1: Hero 컴포넌트 작성 (한국어 포함)**
+- [x] **Step 2: Hero 스타일 작성 (그라데이션 배경)**
+- [x] **Step 3: App.tsx에 적용**
+- [x] **Step 4: 커밋**
 
 ### Task 4: 기술 스택 및 로드맵 섹션 구현
 
@@ -122,10 +59,10 @@ Run: `git add . && git commit -m "feat: add sticky header component"`
 - Create: `src/components/Skills/Skills.tsx`
 - Create: `src/components/Skills/Skills.module.css`
 
-- [ ] **Step 1: Skills 컴포넌트 작성 (Current vs Upcoming 구분)**
-- [ ] **Step 2: Lucide 아이콘을 활용한 시각적 요소 추가**
-- [ ] **Step 3: App.tsx에 적용**
-- [ ] **Step 4: 커밋**
+- [x] **Step 1: Skills 컴포넌트 작성 (Current vs Upcoming 구분)**
+- [x] **Step 2: Lucide 아이콘을 활용한 시각적 요소 추가**
+- [x] **Step 3: App.tsx에 적용**
+- [x] **Step 4: 커밋**
 
 ---
 
@@ -138,10 +75,10 @@ Run: `git add . && git commit -m "feat: add sticky header component"`
 - Create: `src/components/ProjectCard/ProjectCard.module.css`
 - Create: `src/components/ProjectGrid/ProjectGrid.tsx`
 
-- [ ] **Step 1: ProjectCard 컴포넌트 작성 (비디오 플레이어 공간 포함)**
-- [ ] **Step 2: ProjectGrid 컴포넌트 작성 (그리드 레이아웃)**
-- [ ] **Step 3: App.tsx에 적용**
-- [ ] **Step 4: 커밋**
+- [x] **Step 1: ProjectCard 컴포넌트 작성 (비디오 플레이어 공간 포함)**
+- [x] **Step 2: ProjectGrid 컴포넌트 작성 (그리드 레이아웃)**
+- [x] **Step 3: App.tsx에 적용**
+- [x] **Step 4: 커밋**
 
 ### Task 6: 푸터 및 마무리
 
@@ -149,6 +86,6 @@ Run: `git add . && git commit -m "feat: add sticky header component"`
 - Create: `src/components/Footer/Footer.tsx`
 - Modify: `src/index.css` (반응형 최적화)
 
-- [ ] **Step 1: Footer 컴포넌트 작성**
-- [ ] **Step 2: 모바일 반응형 미디어 쿼리 추가**
-- [ ] **Step 3: 최종 빌드 테스트 및 커밋**
+- [x] **Step 1: Footer 컴포넌트 작성**
+- [x] **Step 2: 모바일 반응형 미디어 쿼리 추가**
+- [x] **Step 3: 최종 빌드 테스트 및 커밋**

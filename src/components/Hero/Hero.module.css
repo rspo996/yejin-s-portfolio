@@ -67,13 +67,15 @@
 }
 
 .title {
-  font-size: clamp(2.5rem, 8vw, 4rem);
+  font-size: clamp(2.2rem, 7.5vw, 4rem);
   font-weight: 900;
-  line-height: 1.1;
+  line-height: 1.2;
   margin-bottom: 2.5rem;
   color: var(--text-main);
   text-transform: uppercase;
   letter-spacing: -0.02em;
+  word-break: keep-all;
+  overflow-wrap: break-word;
 }
 
 .soundboard {
